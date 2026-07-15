@@ -1,0 +1,6 @@
+{
+  "name": "TiltCheck",
+  "description": "The Emotional Operating System for Traders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
